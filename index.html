@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tekpet Akaryakıt | Demo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: #ffffff; color: #333; }
+        
+        /* Navbar - Görseldeki Koyu Tasarım */
+        nav {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 15px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav-brand { display: flex; align-items: center; gap: 10px; }
+        .logo-box { background: #e30613; color: white; padding: 5px 10px; font-weight: bold; border-radius: 4px; font-size: 20px; }
+        .brand-text { font-size: 18px; font-weight: 700; letter-spacing: 1px; }
+        .nav-links { display: flex; gap: 20px; list-style: none; }
+        .nav-links a { color: white; text-decoration: none; font-size: 14px; opacity: 0.9; }
+
+        /* Hero Alanı - Görseldeki Büyük İstasyon Resmi */
+        .hero {
+            position: relative;
+            height: 450px;
+            background: url('https://images.unsplash.com/photo-1542338106-2b2170b0545e?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        .hero-overlay {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px 40px;
+            width: 80%;
+            border-radius: 5px;
+        }
+        .hero h1 { font-size: 32px; margin-bottom: 10px; }
+        .hero p { font-size: 16px; font-weight: 300; }
+        .tekpet-badge {
+            position: absolute;
+            bottom: 20px;
+            right: 10%;
+            background: #fff;
+            color: #333;
+            padding: 5px 15px;
+            font-weight: bold;
+            font-size: 12px;
+            border-radius: 3px;
+        }
+
+        /* Hizmetlerimiz - Görseldeki Çerçeveli Yapı */
+        .services {
+            padding: 60px 10%;
+            text-align: center;
+        }
+        .services h2 { margin-bottom: 40px; font-size: 24px; color: #444; }
+        .service-grid {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .service-card {
+            border: 1px solid #e0e0e0;
+            padding: 30px;
+            width: 300px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+        .service-card:hover { border-color: #e30613; }
+        .icon { font-size: 40px; margin-bottom: 20px; display: block; }
+        .service-card h3 { font-size: 18px; margin-bottom: 15px; color: #1a1a1a; }
+        .service-card p { font-size: 14px; color: #777; line-height: 1.5; }
+
+        footer {
+            background: #f8f8f8;
+            padding: 20px;
+            text-align: center;
+            font-size: 12px;
+            color: #999;
+            border-top: 1px solid #eee;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-brand">
+            <div class="logo-box">T</div>
+            <div class="brand-text">TEKPET AKARYAKIT</div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#">Ana Sayfa</a></li>
+            <li><a href="#">Ürünler</a></li>
+            <li><a href="#">Fiyatlar</a></li>
+            <li><a href="#">İletişim</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-overlay">
+            <h1>Enerjimiz Kalitemizden Geliyor</h1>
+            <p>Aracınız için en iyi yakıt, sizler için en konforlu mola durağı.</p>
+        </div>
+        <div class="tekpet-badge">Tekpet Güvencesiyle</div>
+    </section>
+
+    <section class="services">
+        <h2>Hizmetlerimiz</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <span class="icon">⛽</span>
+                <h3>Kaliteli Yakıt</h3>
+                <p>Aytemiz Optimum teknolojisi ile motorunuzu koruyan üstün performanslı yakıtlar.</p>
+            </div>
+            <div class="service-card">
+                <span class="icon">☕</span>
+                <h3>7/24 Market</h3>
+                <p>Taze kahve, atıştırmalıklar ve yolculuk boyunca ihtiyacınız olan her şey burada.</p>
+            </div>
+            <div class="service-card">
+                <span class="icon">🚗</span>
+                <h3>Oto Yıkama</h3>
+                <p>Aracınızın ilk günkü gibi parlaması için profesyonel ve hızlı yıkama hizmeti.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Tekpet Akaryakıt - Tüm Hakları Saklıdır.
+    </footer>
+
+</body>
+</html>
